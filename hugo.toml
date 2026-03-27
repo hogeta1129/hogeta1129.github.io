@@ -2,7 +2,8 @@ baseURL = "https://hogeta1129.github.io/"
 languageCode = "en-us"
 title = "Ryunosuke Tanaka"
 theme = "PaperMod"
-paginate = 10
+[pagination]
+  pagerSize = 10
 
 [params]
   author = "Ryunosuke Tanaka"
