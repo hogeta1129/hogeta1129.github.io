@@ -1,0 +1,51 @@
+baseURL = "https://hogeta1129.github.io/"
+languageCode = "en-us"
+title = "Ryunosuke Tanaka"
+theme = "PaperMod"
+paginate = 10
+
+[params]
+  author = "Ryunosuke Tanaka"
+  description = "M1 Student at Institut Polytechnique de Paris"
+  defaultTheme = "light"
+  showReadingTime = true
+  showPostNavLinks = true
+  showBreadCrumbs = false
+  showCodeCopyButtons = true
+
+  mainSections = []
+
+  [params.profileMode]
+    enabled = true
+    title = "Ryunosuke Tanaka"
+    subtitle = "M1 Student in Applied Mathematics and Statistics · Institut Polytechnique de Paris\n\nInterests: Computer Vision, Statistical Learning"
+    imageUrl = "/images/90940028.jpg"
+    imageWidth = 220
+    imageHeight = 220
+    imageTitle = "Ryunosuke Tanaka"
+
+  [[params.socialIcons]]
+    name = "github"
+    url = "https://github.com/hogeta1129"
+
+  [[params.socialIcons]]
+    name = "googlescholar"
+    url = "https://scholar.google.com/citations?hl=ja&user=tUVK-MIAAAAJ"
+
+  [[params.socialIcons]]
+    name = "email"
+    url = "mailto:"
+
+[menu]
+  [[menu.main]]
+    name = "Notes"
+    url = "/notes/"
+    weight = 1
+  [[menu.main]]
+    name = "About"
+    url = "/about/"
+    weight = 2
+  [[menu.main]]
+    name = "Search"
+    url = "/search/"
+    weight = 3

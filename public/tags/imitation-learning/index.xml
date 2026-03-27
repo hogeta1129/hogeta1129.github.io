@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Imitation-Learning on Ryunosuke Tanaka</title>
+    <link>http://localhost:1313/tags/imitation-learning/</link>
+    <description>Recent content in Imitation-Learning on Ryunosuke Tanaka</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Wed, 25 Mar 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/tags/imitation-learning/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>ViViDex: Learning Vision-based Dexterous Manipulation from Human Videos</title>
+      <link>http://localhost:1313/notes/posts/2026-03-25-vividex/</link>
+      <pubDate>Wed, 25 Mar 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/notes/posts/2026-03-25-vividex/</guid>
+      <description>人間の動画から抽出した軌道を活用し、dexterous manipulation のための vision-based policy を学ぶフレームワークを提案した論文。</description>
+    </item>
+  </channel>
+</rss>
