@@ -43,14 +43,10 @@ theme = "PaperMod"
 
 [menu]
   [[menu.main]]
-    name = "Notes"
-    url = "/notes/"
-    weight = 1
-  [[menu.main]]
     name = "About"
     url = "/about/"
-    weight = 2
+    weight = 1
   [[menu.main]]
     name = "Search"
     url = "/search/"
-    weight = 3
+    weight = 2
