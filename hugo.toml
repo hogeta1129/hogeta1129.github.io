@@ -7,7 +7,7 @@ theme = "PaperMod"
 
 [params]
   author = "Ryunosuke Tanaka"
-  description = "M1 Student at Institut Polytechnique de Paris"
+  description = "M2 Student at Institut Polytechnique de Paris"
   defaultTheme = "light"
   showReadingTime = true
   showPostNavLinks = true
@@ -19,7 +19,7 @@ theme = "PaperMod"
   [params.profileMode]
     enabled = true
     title = "Ryunosuke Tanaka"
-    subtitle = "M1 Student in Applied Mathematics and Statistics · Institut Polytechnique de Paris\n\nInterests: Computer Vision, Statistical Learning"
+    subtitle = "M2 Student in Applied Mathematics and Statistics · Institut Polytechnique de Paris\n\nInterests: Representation Learning, NLP, Information Retrieval"
     imageUrl = "/images/IMG_0988.jpg"
     imageWidth = 220
     imageHeight = 220

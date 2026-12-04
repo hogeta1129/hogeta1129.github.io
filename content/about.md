@@ -4,6 +4,6 @@ title: "About"
 
 ## Ryunosuke Tanaka
 
-M1 Student in Applied Mathematics and Statistics at Institut Polytechnique de Paris.
+M2 Student in Applied Mathematics and Statistics at Institut Polytechnique de Paris.
 
-**Interests:** Computer Vision, Statistical Learning
+**Interests:** Representation Learning, NLP, Information Retrieval
